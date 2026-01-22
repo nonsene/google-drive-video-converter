@@ -1,0 +1,15 @@
+[project]
+name = "mp4-drive-converter"
+version = "0.1.0"
+description = "Automated MP4 to MP3 conversion and Whisper transcription pipeline for Google Drive"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "google-api-python-client>=2.188.0",
+    "google-auth-httplib2>=0.3.0",
+    "google-auth-oauthlib>=1.2.4",
+    "moviepy>=2.2.1",
+    "tenacity>=9.1.2",
+    "tqdm>=4.67.1",
+]

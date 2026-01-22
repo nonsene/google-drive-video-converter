@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Credentials and tokens
+credentials/
+*.json
+!pyproject.json
+
+# Temporary files
+temp/
+*.mp4
+*.mp3
+*.wav
+
+# Logs
+*.log
+pipeline.log
+
+# Docs
+docs/
+/
+# Other files
+examples.py
